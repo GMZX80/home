@@ -186,7 +186,7 @@ a:focus-visible {
   grid-template-columns: minmax(0, 1.4fr) minmax(0, 1fr);
   align-items: center;
   gap: clamp(2.5rem, 6vw, 5.5rem);
-  padding-block: clamp(3.5rem, 6vw, 5.6rem);
+  padding-block: clamp(3.5rem, 5vw, 4.6rem);
 }
 
 .eyebrow {
@@ -220,9 +220,13 @@ a:focus-visible {
 }
 
 .lede {
-  max-width: 52ch;
+  max-width: 58ch;
   color: var(--night-muted);
   font-size: clamp(1rem, 1.62vw, 1.19rem);
+}
+
+.lede strong {
+  color: var(--surface);
 }
 
 .hero a:not(.button),
