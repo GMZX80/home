@@ -348,7 +348,7 @@ a:focus-visible {
 }
 
 .section {
-  padding-block: clamp(3.5rem, 7.2vw, 6.5rem);
+  padding-block: clamp(3rem, 6vw, 5.25rem);
 }
 
 .section + .section {
@@ -610,8 +610,31 @@ a:focus-visible {
   outline-color: var(--gold);
 }
 
-.research-cases {
-  margin-top: clamp(1.35rem, 3.4vw, 2.4rem);
+.career-impact .recognition {
+  border-color: #ddd2b9;
+  background: #f1ead8;
+}
+
+.recognition h3 {
+  margin-top: .45rem;
+}
+
+.section.funding {
+  background: #eeedf5;
+}
+
+.award-meta {
+  margin-bottom: .48rem;
+  color: var(--gold-ink);
+  font-size: .78rem;
+  font-weight: 750;
+}
+
+.funding .award-value {
+  margin-block: .55rem .35rem;
+  color: var(--gold-ink);
+  font: 700 1.8rem/1.1 var(--serif);
+  font-variant-numeric: lining-nums tabular-nums;
 }
 
 .section.regional {
@@ -643,17 +666,6 @@ a:focus-visible {
 
 .section.advisory {
   background: var(--violet);
-}
-
-.sources {
-  margin-top: 1.5rem;
-  color: var(--muted);
-  font-size: .9rem;
-}
-
-.proof .sources {
-  margin-top: .15rem;
-  padding-bottom: 1rem;
 }
 
 .contact {
@@ -782,7 +794,9 @@ a:focus-visible {
 
   .nav nav a {
     font-size: .84rem;
+    line-height: 1.2;
     padding-block: .2rem;
+    white-space: normal;
   }
 
   .case-grid,
