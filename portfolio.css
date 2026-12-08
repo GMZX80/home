@@ -289,8 +289,8 @@ a:focus-visible {
 }
 
 .portrait {
-  justify-self: end;
-  width: min(100%, 26.5rem);
+  justify-self: center;
+  width: min(100%, 21rem);
 }
 
 .portrait img {
@@ -302,13 +302,6 @@ a:focus-visible {
   box-shadow: 0 14px 42px #090a1638;
   object-fit: cover;
   object-position: center 42%;
-}
-
-.portrait figcaption {
-  margin-top: .65rem;
-  color: var(--night-muted);
-  font-size: .81rem;
-  line-height: 1.4;
 }
 
 .proof {
@@ -397,6 +390,10 @@ a:focus-visible {
   margin-top: .8rem;
 }
 
+.feature-copy p + h3 {
+  margin-top: 1.45rem;
+}
+
 .feature-aside {
   min-width: 0;
   padding: clamp(1.15rem, 3vw, 1.85rem);
@@ -405,10 +402,26 @@ a:focus-visible {
   background: var(--violet);
 }
 
-.feature-aside .product-logo {
-  width: 5.6rem;
-  margin-bottom: .95rem;
-  border-radius: .4rem;
+.project-sample {
+  border: 1px solid #cdd8ce;
+  border-radius: .55rem;
+  background: var(--surface);
+}
+
+.project-sample img {
+  width: 100%;
+  border-radius: .5rem .5rem 0 0;
+}
+
+.project-sample figcaption {
+  padding: .8rem 1rem 1rem;
+  border-top: 1px solid #cdd8ce;
+  color: var(--muted);
+  font-size: .9rem;
+}
+
+.project-sample figcaption strong {
+  color: var(--ink);
 }
 
 .text-link,
@@ -444,6 +457,7 @@ a:focus-visible {
 
 .case-grid,
 .game-grid,
+.impact-grid,
 .venture-grid {
   display: grid;
   grid-template-columns: repeat(2, minmax(0, 1fr));
@@ -456,6 +470,7 @@ a:focus-visible {
   margin-top: clamp(1.35rem, 3.4vw, 2.4rem);
 }
 
+.impact-grid,
 .venture-grid {
   grid-template-columns: repeat(3, minmax(0, 1fr));
 }
@@ -529,9 +544,34 @@ a:focus-visible {
   background: var(--green);
 }
 
-.education .feature-aside {
-  border-color: #cdd8ce;
-  background: #f5f7ef;
+.heritage-case {
+  margin-top: clamp(1.35rem, 3.4vw, 2.4rem);
+  padding: clamp(1.15rem, 3vw, 1.85rem);
+  border: 1px solid var(--line);
+  border-radius: .55rem;
+  background: var(--surface);
+}
+
+.heritage-case h3,
+.local-project .feature-aside h3 {
+  margin-block: .45rem .7rem;
+}
+
+.heritage-case p:not(.eyebrow) {
+  max-width: 75ch;
+}
+
+.local-project .section-heading {
+  margin-bottom: 0;
+}
+
+.pilot-steps {
+  margin-bottom: 0;
+  padding-left: 1.35rem;
+}
+
+.pilot-steps li + li {
+  margin-top: .7rem;
 }
 
 .section.advisory {
@@ -542,6 +582,11 @@ a:focus-visible {
   margin-top: 1.5rem;
   color: var(--muted);
   font-size: .9rem;
+}
+
+.proof .sources {
+  margin-top: .15rem;
+  padding-bottom: 1rem;
 }
 
 .contact {
@@ -605,7 +650,7 @@ a:focus-visible {
   }
 
   .hero-grid {
-    gap: 2.2rem;
+    gap: 1.6rem;
   }
 
   .hero h1 {
@@ -614,7 +659,7 @@ a:focus-visible {
 
   .portrait {
     justify-self: start;
-    width: min(100%, 21rem);
+    width: min(100%, 14.75rem);
   }
 
   .portrait img {
@@ -646,6 +691,10 @@ a:focus-visible {
   .case-grid {
     grid-template-columns: repeat(2, minmax(0, 1fr));
   }
+
+  .impact-grid {
+    grid-template-columns: 1fr;
+  }
 }
 
 @media (max-width: 32rem) {
@@ -674,7 +723,7 @@ a:focus-visible {
   }
 
   .hero-grid {
-    padding-block: 3.2rem;
+    padding-block: 2.5rem;
   }
 
   .hero-role {
